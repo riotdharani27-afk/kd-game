@@ -9,6 +9,9 @@
   const hudTimer = document.getElementById("hud-timer");
   const btnRestart = document.getElementById("btn-restart");
   const btnMute = document.getElementById("btn-mute");
+  const btnHowto = document.getElementById("btn-howto");
+  const howtoOverlay = document.getElementById("howto-overlay");
+  const btnHowtoClose = document.getElementById("btn-howto-close");
 
   const overlay = document.getElementById("overlay");
   const overlayTitle = document.getElementById("overlay-title");
@@ -547,6 +550,14 @@
   btnMute.addEventListener("click", () => {
     muted = !muted;
     btnMute.textContent = muted ? "🔇 Muted" : "🔊 Sound";
+  });
+
+  btnHowto.addEventListener("click", () => {
+    howtoOverlay.classList.remove("hidden");
+  });
+
+  btnHowtoClose.addEventListener("click", () => {
+    howtoOverlay.classList.add("hidden");
   });
 
   btnOverlayPrimary.addEventListener("click", () => {

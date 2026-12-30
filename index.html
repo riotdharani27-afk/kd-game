@@ -15,6 +15,7 @@
         <span class="stat" id="hud-timer-wrap">Time: <strong id="hud-timer">--</strong></span>
       </div>
       <div class="hud-group">
+        <button id="btn-howto" class="btn btn-secondary" title="How to Play">❓ How to Play</button>
         <button id="btn-mute" class="btn btn-secondary" title="Toggle Sound">🔊 Sound</button>
         <button id="btn-restart" class="btn btn-primary">↻ Restart</button>
       </div>
@@ -30,6 +31,22 @@
           <div class="overlay-actions">
             <button id="btn-overlay-primary" class="btn btn-primary">Start Game</button>
             <button id="btn-overlay-secondary" class="btn btn-secondary hidden">Restart Level</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="howto-overlay" class="overlay hidden">
+        <div class="overlay-card howto-card">
+          <h1>How to Play</h1>
+          <ul class="howto-list">
+            <li><strong>Aim Fans:</strong> Click and drag any blue fan to rotate its wind cone.</li>
+            <li><strong>Toggle Fans:</strong> Click a fan's center hub (without dragging) to turn it ON or OFF.</li>
+            <li><strong>Goal:</strong> Guide the yellow paper gliders into the green <strong>Goal Zone</strong>.</li>
+            <li><strong>Level 1:</strong> Training layout with no time limit—experiment freely!</li>
+            <li><strong>Level 2:</strong> Watch out for red moving blockers and beat the 45-second timer.</li>
+          </ul>
+          <div class="overlay-actions">
+            <button id="btn-howto-close" class="btn btn-primary">Got It</button>
           </div>
         </div>
       </div>
