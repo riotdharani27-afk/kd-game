@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G0406: Wind Tunnel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <header class="hud-bar">
+      <div class="hud-group">
+        <span class="badge" id="hud-level">Level 1 / 2</span>
+        <span class="stat">Score: <strong id="hud-score">0 / 3</strong></span>
+        <span class="stat" id="hud-timer-wrap">Time: <strong id="hud-timer">--</strong></span>
+      </div>
+      <div class="hud-group">
+        <button id="btn-mute" class="btn btn-secondary" title="Toggle Sound">🔊 Sound</button>
+        <button id="btn-restart" class="btn btn-primary">↻ Restart</button>
+      </div>
+    </header>
+
+    <div class="canvas-wrap">
+      <canvas id="gameCanvas" width="960" height="540"></canvas>
+
+      <div id="overlay" class="overlay hidden">
+        <div class="overlay-card">
+          <h1 id="overlay-title">G0406: Wind Tunnel</h1>
+          <p id="overlay-subtitle">Drag fans to aim the wind. Click a fan's hub to toggle it on/off.</p>
+          <div class="overlay-actions">
+            <button id="btn-overlay-primary" class="btn btn-primary">Start Game</button>
+            <button id="btn-overlay-secondary" class="btn btn-secondary hidden">Restart Level</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="controls-hint">
+      <span><strong>Controls:</strong> Drag any fan to rotate its wind direction • Click fan center to toggle ON/OFF • Guide lightweight gliders into the green Goal Zone</span>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
